@@ -1,0 +1,102 @@
+(footprint "MIC_Electret_D9.7mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Electret capsule 9.7 mm on two pins 2.54 mm apart; pad 1 is minus (case), pad 2 is plus")
+	(property "Reference" "REF**"
+		(at 0 -6 0)
+		(layer "F.SilkS")
+		(uuid "9b6eebc8-790e-5a2e-914c-7fea9da08410")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MIC_Electret_D9.7mm"
+		(at 0 6 0)
+		(layer "F.Fab")
+		(uuid "47385061-df17-5601-90ee-fdfb5a1dd0e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 0 0)
+		(end 4.98 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b494cd73-9d77-5ae7-ae7f-5ca21df0c7e4")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4.85 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "32655801-59fc-511e-8932-574622254ad2")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 5.25 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4dac2c24-204d-525f-b1a2-0b64ddf69051")
+	)
+	(fp_text user "+"
+		(at 3.1 0 0)
+		(layer "F.SilkS")
+		(uuid "ea91febd-e1c6-5662-9eef-1c0df017446b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "-"
+		(at -3.1 0 0)
+		(layer "F.SilkS")
+		(uuid "74667fc6-46d7-5d03-a29b-de9a7890bd2d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -1.27 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "88d73290-bfa3-5fb2-b31c-0b1c3489f1a6")
+	)
+	(pad "2" thru_hole circle
+		(at 1.27 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9b8e31bf-809b-5cbe-931a-4bfa597c5e6f")
+	)
+	(embedded_fonts no)
+)

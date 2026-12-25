@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "zan_beebot")(type "KiCad")(uri "${KIPRJMOD}/lib/zan_beebot.pretty")(options "")(descr ""))
+)

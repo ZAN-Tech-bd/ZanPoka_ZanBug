@@ -1,0 +1,6 @@
+packages:
+  - packages/*
+  - mobile
+
+# Flat node_modules: React Native's native build fails on the long paths of the default layout.
+nodeLinker: hoisted

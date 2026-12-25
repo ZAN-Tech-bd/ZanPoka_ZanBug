@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Zan Bot",
+    "slug": "zan-bot",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "platforms": ["android", "web"],
+    "android": {
+      "package": "com.zantech.zanbot"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      ["react-native-ble-manager", { "neverForLocation": true }],
+      ["expo-camera", { "cameraPermission": "Zan Bot uses the camera to read the QR code on a mat.", "recordAudioAndroid": false }],
+      ["expo-audio", { "microphonePermission": "Zan Bot uses the microphone to record sounds for a mat.", "enableBackgroundPlayback": false }],
+      "expo-document-picker"
+    ]
+  }
+}

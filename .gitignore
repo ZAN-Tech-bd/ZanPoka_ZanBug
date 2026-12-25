@@ -1,0 +1,14 @@
+__pycache__/
+PCB/datasheets/*.pdf
+*.pyc
+node_modules/
+*.lck
+~*
+*-backups/
+fp-info-cache
+*.kicad_prl
+PCB/kicad/out/*
+!PCB/kicad/out/placement.png
+!PCB/kicad/out/schematic.pdf
+.env*
+.claude/settings.local.json
